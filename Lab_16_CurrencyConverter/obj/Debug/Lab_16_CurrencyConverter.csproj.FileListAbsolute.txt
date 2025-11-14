@@ -1,0 +1,15 @@
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\bin\Debug\Lab_16_CurrencyConverter.exe.config
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\bin\Debug\Lab_16_CurrencyConverter.exe
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\bin\Debug\Lab_16_CurrencyConverter.pdb
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\Lab_16_CurrencyConverter.csproj.AssemblyReference.cache
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\MainWindow.g.cs
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\App.g.cs
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\Lab_16_CurrencyConverter_MarkupCompile.cache
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\Lab_16_CurrencyConverter_MarkupCompile.lref
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\MainWindow.baml
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\Lab_16_CurrencyConverter.g.resources
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\Lab_16_CurrencyConverter.Properties.Resources.resources
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\Lab_16_CurrencyConverter.csproj.GenerateResource.cache
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\Lab_16_CurrencyConverter.csproj.CoreCompileInputs.cache
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\Lab_16_CurrencyConverter.exe
+H:\Колледж\ИСРПО\Lab_16_CurrencyConverter\obj\Debug\Lab_16_CurrencyConverter.pdb
