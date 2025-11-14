@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Lab_16_SimpleRegistrationApp/1.0.0": {
+        "runtime": {
+          "Lab_16_SimpleRegistrationApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lab_16_SimpleRegistrationApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
